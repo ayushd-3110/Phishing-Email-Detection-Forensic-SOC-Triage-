@@ -1,0 +1,16 @@
+From: Example Notices <notices@example.test>
+To: Analyst <analyst@example.test>
+Reply-To: case08@relay.test
+Return-Path: <bounce@relay.test>
+Subject: [SYNTHETIC] Payroll notice
+Date: 08 Aug 2026 10:00:00 +0000
+Message-ID: <soc-08@example.test>
+Received: from outbound.relay.test (192.0.2.27) by mx.example.test; 08 Aug 2026 10:00:05 +0000
+Authentication-Results: mx.example.test;
+ spf=fail smtp.mailfrom=relay.test;
+ dkim=pass header.d=example.test;
+ dmarc=pass header.from=example.test
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Fictional training message. See https://payroll.invalid/review

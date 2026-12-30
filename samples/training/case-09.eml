@@ -1,0 +1,16 @@
+From: Example Notices <notices@example.test>
+To: Analyst <analyst@example.test>
+Reply-To: case09@relay.test
+Return-Path: <bounce@example.test>
+Subject: [SYNTHETIC] Calendar invitation
+Date: 09 Aug 2026 10:00:00 +0000
+Message-ID: <soc-09@example.test>
+Received: from outbound.relay.test (192.0.2.28) by mx.example.test; 09 Aug 2026 10:00:05 +0000
+Authentication-Results: mx.example.test;
+ spf=pass smtp.mailfrom=example.test;
+ dkim=fail header.d=relay.test;
+ dmarc=pass header.from=example.test
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<p>Fictional training message.</p><a href="https://calendar.invalid/review">Example Portal</a>

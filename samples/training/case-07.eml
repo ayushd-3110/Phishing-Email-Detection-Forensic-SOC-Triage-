@@ -1,0 +1,16 @@
+From: Example Notices <notices@example.test>
+To: Analyst <analyst@example.test>
+Reply-To: case07@relay.test
+Return-Path: <bounce@relay.test>
+Subject: [SYNTHETIC] Helpdesk update
+Date: 07 Aug 2026 10:00:00 +0000
+Message-ID: <soc-07@example.test>
+Received: from outbound.relay.test (192.0.2.26) by mx.example.test; 07 Aug 2026 10:00:05 +0000
+Authentication-Results: mx.example.test;
+ spf=neutral smtp.mailfrom=relay.test;
+ dkim=none header.d=relay.test;
+ dmarc=none header.from=example.test
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<p>Fictional training message.</p><a href="https://helpdesk.invalid/review">Example Portal</a>

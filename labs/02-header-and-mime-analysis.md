@@ -1,0 +1,7 @@
+# 02 · Read headers and extract evidence
+
+1. From PowerShell at the project root run `python .\scripts\inspect_eml.py .\samples\training\case-01.eml`. To analyze a real original offline, replace the path with its private EML path and redirect output into an ignored `private\parsed` file.
+2. Compare visible From and Reply-To, envelope Return-Path, Message-ID and Date. Construct the Received timeline from bottom to top, but assign trust from the receiving boundary down. Stop treating hops as verified when they cross outside known receiver infrastructure.
+3. Use Authentication-Results inserted by the receiving system. SPF authenticates the envelope identity or HELO. DKIM validates a signed message and identifies the signing domain in `d=`. DMARC asks whether a passing SPF or DKIM domain aligns with the visible From domain. Record each result, identity, alignment and trusted verifier. If trusted results are absent, mark them unknown.
+4. Review defanged URLs in text and HTML link attributes. Compare displayed wording with destination hostname. Record suspicious mismatches, redirects visible in text, and token-bearing links privately. The parser performs offline extraction and hashing. It never opens a URL or writes attachment bytes to disk.
+5. Compare declared MIME type, extension and attachment SHA-256. Record encrypted/archive entries as requiring approved sandbox escalation. Use the [case template](../templates/case-report.md) and preserve raw evidence separately.

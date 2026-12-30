@@ -1,0 +1,9 @@
+private/
+__pycache__/
+*.pyc
+.venv/
+
+.venv/
+private/
+__pycache__/
+*.pyc

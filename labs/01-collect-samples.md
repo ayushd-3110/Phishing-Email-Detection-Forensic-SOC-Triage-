@@ -1,0 +1,7 @@
+# 01 · Collect and inventory EMLs
+
+1. Set up a disposable analysis VM with Python 3.11 or newer and a plain-text editor. Snapshot it. Disable preview panes and shared clipboard/folders before working with real samples. Analyze originals offline.
+2. Read the [Phishing Pot dataset card](https://github.com/rf-peixoto/phishing_pot/blob/main/DATASET_CARD.md). Review the corpus terms and choose 8–10 samples for which local analysis is authorized. Use an approved mailbox export as an alternative. Look for intact Received and Authentication-Results fields, distinct sender domains or lures, and MIME variation. Treat the corpus label as a lead and independently classify each sample.
+3. In the VM create `private/raw` and `private/parsed` in the project folder. Save each message in original EML form under `private/raw`. Where the provider offers it, use **Download original** or **Save as .eml**. Record provenance, capture date if known, and your acquisition timestamp. Forwarded or copied text can lose headers.
+4. In PowerShell from the project root run `Get-FileHash -Algorithm SHA256 .\private\raw\*.eml`. Record the digest for each row in [sample-inventory.csv](../templates/sample-inventory.csv). Use the ten `samples/training` files to practice first. Their labels and mail infrastructure are fictional.
+5. Keep an original copy and analyze separately. Create one case report per selected sample. Before publishing, review URLs, addresses, attachments, domains, and timestamps for identifiers or sensitive data.

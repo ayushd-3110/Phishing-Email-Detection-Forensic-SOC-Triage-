@@ -1,0 +1,25 @@
+From: Example Notices <notices@example.test>
+To: Analyst <analyst@example.test>
+Reply-To: case02@relay.test
+Return-Path: <bounce@relay.test>
+Subject: [SYNTHETIC] Invoice follow-up
+Date: 02 Aug 2026 10:00:00 +0000
+Message-ID: <soc-02@example.test>
+Received: from outbound.relay.test (192.0.2.21) by mx.example.test; 02 Aug 2026 10:00:05 +0000
+Authentication-Results: mx.example.test;
+ spf=pass smtp.mailfrom=relay.test;
+ dkim=pass header.d=example.test;
+ dmarc=pass header.from=example.test
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="lab-fixture"
+
+--lab-fixture
+Content-Type: text/plain; charset=utf-8
+
+Fictional training message. See https://invoice.invalid/review
+--lab-fixture
+Content-Type: text/plain
+Content-Disposition: attachment; filename="training-note.txt"
+
+Inert synthetic attachment for hashing practice.
+--lab-fixture--

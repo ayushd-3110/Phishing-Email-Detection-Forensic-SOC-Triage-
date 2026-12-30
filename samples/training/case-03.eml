@@ -1,0 +1,16 @@
+From: Example Notices <notices@example.test>
+To: Analyst <analyst@example.test>
+Reply-To: case03@relay.test
+Return-Path: <bounce@relay.test>
+Subject: [SYNTHETIC] Shared document
+Date: 03 Aug 2026 10:00:00 +0000
+Message-ID: <soc-03@example.test>
+Received: from outbound.relay.test (192.0.2.22) by mx.example.test; 03 Aug 2026 10:00:05 +0000
+Authentication-Results: mx.example.test;
+ spf=pass smtp.mailfrom=relay.test;
+ dkim=fail header.d=relay.test;
+ dmarc=fail header.from=example.test
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<p>Fictional training message.</p><a href="https://document.invalid/review">Example Portal</a>
